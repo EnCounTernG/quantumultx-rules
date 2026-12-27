@@ -7,12 +7,20 @@
 ## 广覆盖分流选项：AWAvenue 秋风广告规则
 
 - 仓库：[TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)
-- 已成功读取的原生 QX 分流资源：[AWAvenue-Ads-Rule-QuantumultX.list](https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list)
 - 作者的 QX 导入说明：[Quantumult X 使用教程](https://doc.awads.cc/QuantumultX.html)
 
-如果本仓库 24 条基础域名规则覆盖不足，可将上述订阅作为 `ads.list` 的替代项：在 QX「分流 → 资源规则」添加链接，策略设为 `reject`，资源解析器关闭，使用规则分流模式。替换时停用原基础列表，便于定位后续误拦截。它是分流资源，不应导入重写或节点订阅，也不需要 HTTP Capture。
+本次已成功读取以下两个原生 QX 分流文件：
 
-**这个已核实的 URL 是上游完整版，不是仅广告版本。** 作者说明完整版同时包含广告、隐私和“不受欢迎”规则，后者可能涉及更新、推送、P2P/PCDN 等连接。因此它覆盖更广，也超出本仓库主配置仅处理明确广告请求的范围；对评论、消息、更新等兼容性敏感时，先保留本仓库的小列表。此目录没有提供未读取验证的其他变体 URL。
+| 版本 | 本次条数 | 订阅地址 |
+| --- | ---: | --- |
+| 仅广告 Only.Ads | 684 | [AWAvenue-Ads-Rule-QuantumultX-Only.Ads.list](https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX-Only.Ads.list) |
+| 完整版 | 1,013 | [AWAvenue-Ads-Rule-QuantumultX.list](https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list) |
+
+对于扩大去广告覆盖、减少无关功能干预的目标，优先考虑 Only.Ads。此前未成功读取该变体只是访问问题，目前已经取得正文并核实其标题与条数。
+
+在 QX「分流 → 资源规则」添加选定链接，策略设为 `reject`，资源解析器关闭，使用规则分流模式。它可替代本仓库 24 条小范围 `ads.list`；为便于排查，先使用一个基础列表。它是分流资源，不应导入重写或节点订阅，也不需要 HTTP Capture 常开。
+
+完整版同时包含广告、隐私和“不受欢迎”规则，后者可能涉及更新、推送、P2P/PCDN 等连接，按需选择。更多数量对比、覆盖深度和限制见 [coverage.md](coverage.md)。
 
 ## 按 App 查阅的 QX 重写来源
 

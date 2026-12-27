@@ -1,0 +1,14 @@
+{
+  "demo_id": "encounterng-qx-rewrite-demo-v1",
+  "message": "这是仓库提供的原始示例数据。",
+  "items": [
+    { "id": "article-1", "kind": "content", "title": "示例文章 A" },
+    { "id": "ad-1", "kind": "ad", "title": "虚构广告卡片" },
+    { "id": "comment-1", "kind": "comment", "title": "示例评论" },
+    { "id": "article-2", "kind": "content", "title": "广告识别方法（正常文章）" }
+  ],
+  "meta": {
+    "source": "repository-fixture",
+    "version": 1
+  }
+}
