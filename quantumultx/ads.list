@@ -1,0 +1,39 @@
+#!name=QX 广告拦截 · 域名基础
+#!desc=小范围广告服务和广告素材域名；用于分流资源。使用已有基础广告列表时可不重复导入。
+# Version: 1.0.0
+# Reviewed: 2026-12-27
+# Import: Quantumult X > Filter > Filter resources. Resource parser: off.
+# These filter rules do not need HTTP Capture, MitM, or a rewrite script.
+# Only listed hosts / dedicated ad-service suffixes are rejected.
+# Sources and limitations: adblock.sources.md.
+
+# 小红书：广告图片及广告视频素材。
+host, ads-img-qc.xhscdn.com, reject
+host, ads-img-al.xhscdn.com, reject
+host, ads-video-al.xhscdn.com, reject
+host, ads-video-qc.xhscdn.com, reject
+host, t-ads.xiaohongshu.com, reject
+
+# 国内应用中的独立广告服务。
+host, ad.12306.cn, reject
+host, adstrategy.biz.weibo.com, reject
+host, mobads.baidu.com, reject
+host, cpro.baidu.com, reject
+host, pos.baidu.com, reject
+host, ad.360in.com, reject
+host, ad.365rili.com, reject
+host, ad.17173.com, reject
+host, adsview.qq.com, reject
+host, adsview2.qq.com, reject
+
+# 海外应用/网页使用的广告投放服务。
+# 仅拦截这些独立广告服务；不代表能清除 YouTube/X/Reddit 的所有内嵌广告。
+host, pagead2.googlesyndication.com, reject
+host, tpc.googlesyndication.com, reject
+host, afs.googlesyndication.com, reject
+host, googleads.g.doubleclick.net, reject
+host, mobileads.google.com, reject
+host, mads.amazon.com, reject
+host-suffix, amazon-adsystem.com, reject
+host, ads.pubmatic.com, reject
+host, ads.inmobi.com, reject
